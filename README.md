@@ -6,6 +6,9 @@ Large serif time, exact days and hours countdown to Christmas, a cross-shaped St
 
 **Pebble Appstore:** https://apps.repebble.com/94ca20941e6643668dfda6fe
 
+**Rebble Appstore:** https://apps.rebble.io/en_US/application/6b274689bb67910009ef07b4
+
+
 ## Screenshots
 
 | Pebble Time 2 | Pebble Time 2, snow |
