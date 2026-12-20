@@ -1,0 +1,57 @@
+{
+  "name": "christmas-countdown",
+  "author": "MotherWit",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Star of Bethlehem Countdown",
+    "uuid": "d8489dd9-e8df-4d1e-8174-e94a4db7978f",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "emery",
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "resources": {
+      "media": [
+        {
+          "type": "font",
+          "name": "FONT_TIME_64",
+          "file": "fonts/LiberationSerif-Bold.ttf",
+          "characterRegex": "[0-9:]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_NUM_56",
+          "file": "fonts/LiberationSerif-Bold.ttf",
+          "characterRegex": "[0-9]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_LABEL_26",
+          "file": "fonts/LiberationSerif-Bold.ttf",
+          "characterRegex": "[DAYShm]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_TEXT_22",
+          "file": "fonts/LiberationSerif-Bold.ttf",
+          "characterRegex": "[A-Za-z0-9 !+]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_TEXT_18",
+          "file": "fonts/LiberationSerif-Bold.ttf",
+          "characterRegex": "[A-Za-z0-9 !+]"
+        }
+      ]
+    }
+  }
+}

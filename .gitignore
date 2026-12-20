@@ -1,0 +1,7 @@
+build/
+node_modules/
+*.pbw
+*.bak
+.lock-waf*
+test/host_test
+.DS_Store
